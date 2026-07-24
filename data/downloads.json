@@ -1,0 +1,103 @@
+{
+  "resources": [
+    {
+      "id": "res-1",
+      "title": "拼音字母卡（全套）",
+      "icon": "🔤",
+      "category": "语文",
+      "type": "PDF",
+      "size": "2.3 MB",
+      "description": "包含23个声母、24个韵母、16个整体认读音节卡片，可打印裁剪使用",
+      "url": "#",
+      "coming": true
+    },
+    {
+      "id": "res-2",
+      "title": "数字描红练习纸",
+      "icon": "✏️",
+      "category": "数学",
+      "type": "PDF",
+      "size": "1.5 MB",
+      "description": "0-9数字描红，含笔顺指导和空白练习格",
+      "url": "#",
+      "coming": true
+    },
+    {
+      "id": "res-3",
+      "title": "10以内加减法练习册",
+      "icon": "➕",
+      "category": "数学",
+      "type": "PDF",
+      "size": "3.1 MB",
+      "description": "10以内加减法练习题，由易到难分级编排",
+      "url": "#",
+      "coming": true
+    },
+    {
+      "id": "res-4",
+      "title": "舒尔特方格训练表",
+      "icon": "🎯",
+      "category": "能力",
+      "type": "PDF",
+      "size": "0.8 MB",
+      "description": "3×3到5×5多级难度，专注力训练必备",
+      "url": "#",
+      "coming": true
+    },
+    {
+      "id": "res-5",
+      "title": "常用汉字描红本",
+      "icon": "📝",
+      "category": "语文",
+      "type": "PDF",
+      "size": "4.2 MB",
+      "description": "100个高频汉字描红，含笔画顺序和组词",
+      "url": "#",
+      "coming": true
+    },
+    {
+      "id": "res-6",
+      "title": "英语字母描红卡",
+      "icon": "🔠",
+      "category": "英语",
+      "type": "PDF",
+      "size": "1.8 MB",
+      "description": "26个英文字母大小写描红，含相关单词配图",
+      "url": "#",
+      "coming": true
+    },
+    {
+      "id": "res-7",
+      "title": "儿童作息打卡表",
+      "icon": "⏰",
+      "category": "习惯",
+      "type": "PDF",
+      "size": "0.5 MB",
+      "description": "可视化每日作息表，含打卡贴纸，帮孩子建立时间观念",
+      "url": "#",
+      "coming": true
+    },
+    {
+      "id": "res-8",
+      "title": "入学准备物品清单",
+      "icon": "✅",
+      "category": "综合",
+      "type": "PDF",
+      "size": "0.3 MB",
+      "description": "入学前需准备的物品清单及购买建议，可打印勾选",
+      "url": "#",
+      "coming": true
+    },
+    {
+      "id": "res-9",
+      "title": "亲子阅读打卡记录表",
+      "icon": "📚",
+      "category": "语文",
+      "type": "PDF",
+      "size": "0.6 MB",
+      "description": "月历式阅读打卡表，记录每天阅读的书目和时长",
+      "url": "#",
+      "coming": true
+    }
+  ]
+}

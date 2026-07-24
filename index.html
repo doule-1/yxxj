@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="幼小衔接课程平台——帮助家长了解幼小衔接内容，陪伴孩子从容过渡">
+    <meta property="og:title" content="幼小衔接·从容过渡">
+    <meta property="og:description" content="一站式幼小衔接课程体系，陪你和孩子一起做好准备">
+    <title>幼小衔接·从容过渡</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 顶部状态栏占位 -->
+<div class="status-bar"></div>
+
+<!-- 主内容区 -->
+<main id="app">
+
+    <!-- ====== 首页 ====== -->
+    <section id="page-home" class="page active">
+
+        <!-- Banner -->
+        <div class="hero">
+            <div class="hero-bg">
+                <div class="hero-stars">
+                    <span class="star" style="top:10%;left:10%">⭐</span>
+                    <span class="star" style="top:20%;left:80%">🌟</span>
+                    <span class="star" style="top:60%;left:15%">✨</span>
+                    <span class="star" style="top:50%;left:70%">💫</span>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">幼小衔接<span class="highlight">·</span>从容过渡</h1>
+                <p class="hero-subtitle">陪你和孩子一起，做好入学准备</p>
+            </div>
+        </div>
+
+        <!-- 快捷入口 -->
+        <div class="quick-entries">
+            <div class="quick-entry" onclick="navigateTo('curriculum')">
+                <div class="qe-icon" style="background:#FFF0F0">📖</div>
+                <span>课程体系</span>
+            </div>
+            <div class="quick-entry" onclick="navigateTo('guide')">
+                <div class="qe-icon" style="background:#F0FFF4">💡</div>
+                <span>陪伴指南</span>
+            </div>
+            <div class="quick-entry" onclick="navigateTo('resources')">
+                <div class="qe-icon" style="background:#FFF8E1">📥</div>
+                <span>学习资源</span>
+            </div>
+            <div class="quick-entry" onclick="navigateTo('precheck')">
+                <div class="qe-icon" style="background:#F3E5F5">✅</div>
+                <span>入学自测</span>
+            </div>
+        </div>
+
+        <!-- 课程分类卡片 -->
+        <div class="section">
+            <div class="section-header">
+                <h2>课程体系</h2>
+                <a class="section-more" onclick="navigateTo('curriculum')">查看全部 →</a>
+            </div>
+            <div class="category-cards" id="home-categories"></div>
+        </div>
+
+        <!-- 热门指南 -->
+        <div class="section">
+            <div class="section-header">
+                <h2>陪伴指南</h2>
+                <a class="section-more" onclick="navigateTo('guide')">更多指南 →</a>
+            </div>
+            <div class="guide-cards" id="home-guides"></div>
+        </div>
+
+        <!-- 底部留白 -->
+        <div class="bottom-spacer"></div>
+    </section>
+
+    <!-- ====== 课程体系页 ====== -->
+    <section id="page-curriculum" class="page">
+        <div class="page-header">
+            <h2>📖 课程体系</h2>
+            <p>五大领域，科学衔接</p>
+        </div>
+        <div class="category-tabs" id="category-tabs"></div>
+        <div class="subject-list" id="subject-list"></div>
+        <div class="bottom-spacer"></div>
+    </section>
+
+    <!-- ====== 陪伴指南页 ====== -->
+    <section id="page-guide" class="page">
+        <div class="page-header">
+            <h2>💡 陪伴指南</h2>
+            <p>科学方法，轻松陪伴</p>
+        </div>
+        <div class="guide-list" id="guide-list"></div>
+        <div class="bottom-spacer"></div>
+    </section>
+
+    <!-- ====== 学习资源页 ====== -->
+    <section id="page-resources" class="page">
+        <div class="page-header">
+            <h2>📥 学习资源</h2>
+            <p>可下载打印，方便使用</p>
+        </div>
+        <div class="resource-tags" id="resource-tags"></div>
+        <div class="resource-list" id="resource-list"></div>
+        <div class="bottom-spacer"></div>
+    </section>
+
+    <!-- ====== 入学自测页 ====== -->
+    <section id="page-precheck" class="page">
+        <div class="page-header">
+            <h2>✅ 入学准备自测</h2>
+            <p>看看孩子还需要准备什么</p>
+        </div>
+        <div class="checklist" id="checklist"></div>
+        <div class="bottom-spacer"></div>
+    </section>
+
+    <!-- ====== 我的页面 ====== -->
+    <section id="page-mine" class="page">
+        <div class="page-header">
+            <h2>👨‍👩‍👧 关于</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-card">
+                <div class="about-logo">🎒</div>
+                <h3>幼小衔接·从容过渡</h3>
+                <p>专为3-7岁孩子家长打造</p>
+                <p>帮助家长了解幼小衔接，掌握陪伴方法</p>
+            </div>
+            <div class="about-section">
+                <h4>📌 内容来源</h4>
+                <p>课程内容参考教育部《幼儿园入学准备教育指导要点》及多家省级示范幼儿园、小学的入学准备方案整理而成。</p>
+            </div>
+            <div class="about-section">
+                <h4>⚠️ 免责声明</h4>
+                <p>本平台内容仅供家长参考，非强制性标准。每个孩子的发展节奏不同，请根据孩子实际情況灵活调整。</p>
+            </div>
+            <div class="about-section">
+                <h4>📧 反馈与建议</h4>
+                <p>如对内容有任何建议或发现错误，欢迎反馈。</p>
+            </div>
+        </div>
+        <div class="bottom-spacer"></div>
+    </section>
+
+    <!-- ====== 课程/指南详情弹窗 ====== -->
+    <div class="modal" id="modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content" id="modal-content">
+            <div class="modal-header">
+                <button class="modal-close" onclick="closeModal()">✕</button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+</main>
+
+<!-- 底部导航栏 -->
+<nav class="bottom-nav">
+    <div class="nav-item active" data-page="home" onclick="switchTab('home')">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">首页</span>
+    </div>
+    <div class="nav-item" data-page="curriculum" onclick="switchTab('curriculum')">
+        <span class="nav-icon">📖</span>
+        <span class="nav-label">课程</span>
+    </div>
+    <div class="nav-item" data-page="resources" onclick="switchTab('resources')">
+        <span class="nav-icon">📥</span>
+        <span class="nav-label">资源</span>
+    </div>
+    <div class="nav-item" data-page="mine" onclick="switchTab('mine')">
+        <span class="nav-icon">👤</span>
+        <span class="nav-label">我的</span>
+    </div>
+</nav>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
